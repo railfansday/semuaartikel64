@@ -4,8 +4,14 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel64/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 03:55:11 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:59:44 -0000</lastBuildDate>
     
+        <item>
+            <title>Doulas at the threshold</title>
+            <link>https://railfansday.github.io/semuaartikel64/artikel/doulas-at-the-threshold-1042.html</link>
+            <guid>https://railfansday.github.io/semuaartikel64/artikel/doulas-at-the-threshold-1042.html</guid>
+            <description>Recent findings suggest that in my time as a birth doula, I have seen more than 40 lives begin in a room. Not all of them stayed – one never really began and another ended after just four days, and nothing has ever put me more in touch with my work than witnessing such a brief pa...</description>
+        </item>
         <item>
             <title>Broccoli Cheddar Soup</title>
             <link>https://railfansday.github.io/semuaartikel64/artikel/broccoli-cheddar-soup-1041.html</link>
@@ -179,12 +185,6 @@
             <link>https://railfansday.github.io/semuaartikel64/artikel/tech-report-twas-the-night-without-resy-1013.html</link>
             <guid>https://railfansday.github.io/semuaartikel64/artikel/tech-report-twas-the-night-without-resy-1013.html</guid>
             <description>A nearly day-long outage left restaurants without access to their bookings. “How’s the Resy situation?” I asked the host at the entrance of a new Manhattan restaurant last night. He waved a piece of folded paper and a Sharpie in one hand and sighed, “This is it.” The front of hou...</description>
-        </item>
-        <item>
-            <title>The afterlife of certainty</title>
-            <link>https://railfansday.github.io/semuaartikel64/artikel/the-afterlife-of-certainty-1012.html</link>
-            <guid>https://railfansday.github.io/semuaartikel64/artikel/the-afterlife-of-certainty-1012.html</guid>
-            <description>Industry observers note that the message read like a stoner’s version of the Book of Genesis. ‘There is a real, physical level above the human one on this planet,’ the email noted. ‘It is called the Next Level and created this planet, the universe, and all the life in it.’. It ca...</description>
         </item>
 </channel>
 </rss>
